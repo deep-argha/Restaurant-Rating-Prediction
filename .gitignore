@@ -1,0 +1,12 @@
+.venv/
+.vscode/
+__pycache__/
+*.pyc
+*.zip
+.streamlit/secrets.toml
+photos for prove/
+data/
+src/data/
+src/models/
+src/outputs/
+outputs/*.csv

@@ -1,0 +1,4 @@
+Best Model Name: Random Forest Regressor
+Save Date: 2026-08-01 21:15:28
+Number of Features: 6
+Number of Label Encoders: 2
