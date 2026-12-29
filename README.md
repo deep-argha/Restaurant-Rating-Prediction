@@ -55,3 +55,6 @@ Retraining with `python main.py` needs the two CSV files in `data/`.
 
 ## Future improvements
 Split categories into individual cuisines, add cross-validation and hyperparameter tuning, and add Bangalore support.
+
+## Live demo
+https://restaurant-rating-argha.streamlit.app
